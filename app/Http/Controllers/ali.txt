@@ -1,0 +1,8 @@
+return DB::transaction(function () use ($request, $course, $user) {
+            try {
+            } catch (\Exception $e) {
+                return response()->json([
+                    'success' => false,
+                    'error' => 'خطایی در ویرایش دوره رخ داده است. لطفاً مجدداً تلاش کنید.'
+                ]);
+            }
